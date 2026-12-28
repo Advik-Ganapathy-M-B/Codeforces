@@ -6,25 +6,48 @@
 
 | Total Problems | Topics |
 |---|---|
-| 2 | 5 |
+| 3 | 9 |
 
 ---
 
 ## 📂 Topic-Wise Problems
 
-- [brute force](#brute-force) (1)
+- [binary search](#binary-search) (1)
+- [brute force](#brute-force) (2)
+- [constructive algorithms](#constructive-algorithms) (1)
+- [data structures](#data-structures) (1)
 - [games](#games) (1)
-- [greedy](#greedy) (2)
-- [implementation](#implementation) (1)
+- [greedy](#greedy) (3)
+- [implementation](#implementation) (2)
 - [math](#math) (1)
+- [two pointers](#two-pointers) (1)
 
 ---
+
+### binary search
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 2227D | [Palindromex](https://codeforces.com/contest/2227/problem/D) | 1200 | [C++20 (GCC 13-64)](https://github.com/Advik-Ganapathy-M-B/Codeforces/blob/HEAD/2227/D%20-%20Palindromex/solution.cpp) |
 
 ### brute force
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
+| 2227D | [Palindromex](https://codeforces.com/contest/2227/problem/D) | 1200 | [C++20 (GCC 13-64)](https://github.com/Advik-Ganapathy-M-B/Codeforces/blob/HEAD/2227/D%20-%20Palindromex/solution.cpp) |
 | 2300A | [Blue Candies Only](https://codeforces.com/contest/2300/problem/A) | Unrated | [C++20 (GCC 13-64)](https://github.com/Advik-Ganapathy-M-B/Codeforces/blob/HEAD/2300/A%20-%20Blue%20Candies%20Only/solution.cpp) |
+
+### constructive algorithms
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 2227D | [Palindromex](https://codeforces.com/contest/2227/problem/D) | 1200 | [C++20 (GCC 13-64)](https://github.com/Advik-Ganapathy-M-B/Codeforces/blob/HEAD/2227/D%20-%20Palindromex/solution.cpp) |
+
+### data structures
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 2227D | [Palindromex](https://codeforces.com/contest/2227/problem/D) | 1200 | [C++20 (GCC 13-64)](https://github.com/Advik-Ganapathy-M-B/Codeforces/blob/HEAD/2227/D%20-%20Palindromex/solution.cpp) |
 
 ### games
 
@@ -36,6 +59,7 @@
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
+| 2227D | [Palindromex](https://codeforces.com/contest/2227/problem/D) | 1200 | [C++20 (GCC 13-64)](https://github.com/Advik-Ganapathy-M-B/Codeforces/blob/HEAD/2227/D%20-%20Palindromex/solution.cpp) |
 | 2300A | [Blue Candies Only](https://codeforces.com/contest/2300/problem/A) | Unrated | [C++20 (GCC 13-64)](https://github.com/Advik-Ganapathy-M-B/Codeforces/blob/HEAD/2300/A%20-%20Blue%20Candies%20Only/solution.cpp) |
 | 2300B | [Fish Love Bottle](https://codeforces.com/contest/2300/problem/B) | Unrated | [C++20 (GCC 13-64)](https://github.com/Advik-Ganapathy-M-B/Codeforces/blob/HEAD/2300/B%20-%20Fish%20Love%20Bottle/solution.cpp) |
 
@@ -43,6 +67,7 @@
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
+| 2227D | [Palindromex](https://codeforces.com/contest/2227/problem/D) | 1200 | [C++20 (GCC 13-64)](https://github.com/Advik-Ganapathy-M-B/Codeforces/blob/HEAD/2227/D%20-%20Palindromex/solution.cpp) |
 | 2300A | [Blue Candies Only](https://codeforces.com/contest/2300/problem/A) | Unrated | [C++20 (GCC 13-64)](https://github.com/Advik-Ganapathy-M-B/Codeforces/blob/HEAD/2300/A%20-%20Blue%20Candies%20Only/solution.cpp) |
 
 ### math
@@ -50,6 +75,12 @@
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
 | 2300B | [Fish Love Bottle](https://codeforces.com/contest/2300/problem/B) | Unrated | [C++20 (GCC 13-64)](https://github.com/Advik-Ganapathy-M-B/Codeforces/blob/HEAD/2300/B%20-%20Fish%20Love%20Bottle/solution.cpp) |
+
+### two pointers
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 2227D | [Palindromex](https://codeforces.com/contest/2227/problem/D) | 1200 | [C++20 (GCC 13-64)](https://github.com/Advik-Ganapathy-M-B/Codeforces/blob/HEAD/2227/D%20-%20Palindromex/solution.cpp) |
 
 ---
 
