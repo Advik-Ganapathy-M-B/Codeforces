@@ -6,7 +6,7 @@
 
 | Total Problems | Topics |
 |---|---|
-| 3 | 9 |
+| 4 | 9 |
 
 ---
 
@@ -14,12 +14,12 @@
 
 - [binary search](#binary-search) (1)
 - [brute force](#brute-force) (2)
-- [constructive algorithms](#constructive-algorithms) (1)
+- [constructive algorithms](#constructive-algorithms) (2)
 - [data structures](#data-structures) (1)
 - [games](#games) (1)
 - [greedy](#greedy) (3)
 - [implementation](#implementation) (2)
-- [math](#math) (1)
+- [math](#math) (2)
 - [two pointers](#two-pointers) (1)
 
 ---
@@ -42,6 +42,7 @@
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
 | 2227D | [Palindromex](https://codeforces.com/contest/2227/problem/D) | 1200 | [C++20 (GCC 13-64)](https://github.com/Advik-Ganapathy-M-B/Codeforces/blob/HEAD/2227/D%20-%20Palindromex/solution.cpp) |
+| 2285A | [Composite Permutation](https://codeforces.com/contest/2285/problem/A) | 800 | [C++20 (GCC 13-64)](https://github.com/Advik-Ganapathy-M-B/Codeforces/blob/HEAD/2285/A%20-%20Composite%20Permutation/solution.cpp) |
 
 ### data structures
 
@@ -74,6 +75,7 @@
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
+| 2285A | [Composite Permutation](https://codeforces.com/contest/2285/problem/A) | 800 | [C++20 (GCC 13-64)](https://github.com/Advik-Ganapathy-M-B/Codeforces/blob/HEAD/2285/A%20-%20Composite%20Permutation/solution.cpp) |
 | 2300B | [Fish Love Bottle](https://codeforces.com/contest/2300/problem/B) | Unrated | [C++20 (GCC 13-64)](https://github.com/Advik-Ganapathy-M-B/Codeforces/blob/HEAD/2300/B%20-%20Fish%20Love%20Bottle/solution.cpp) |
 
 ### two pointers
